@@ -1,0 +1,9 @@
+stages:
+  preprocess:
+    cmd: python src/preprocess.py
+    deps:
+      - src/preprocess.py
+      - data/raw/teen_screen_time.csv
+    outs:
+      - data/processed/train.csv
+      - data/processed/test.csv

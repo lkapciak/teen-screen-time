@@ -1,0 +1,22 @@
+schema: '2.0'
+stages:
+  preprocess:
+    cmd: python src/preprocess.py
+    deps:
+    - path: data/raw/teen_screen_time.csv
+      hash: md5
+      md5: a8cc5bd9689755aba6cd1896a44bf57c
+      size: 709670
+    - path: src/preprocess.py
+      hash: md5
+      md5: 2b6ad0aacd9a3165d8a3b39bb9ec1198
+      size: 724
+    outs:
+    - path: data/processed/test.csv
+      hash: md5
+      md5: 6a3e17fbdbaf14973b3be6ed2bc04dcc
+      size: 118825
+    - path: data/processed/train.csv
+      hash: md5
+      md5: 23627bf5ea607af5d88e84e73a1cf484
+      size: 474036
