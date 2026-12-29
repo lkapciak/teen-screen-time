@@ -5,8 +5,8 @@ stages:
     deps:
     - path: data/raw/teen_screen_time.csv
       hash: md5
-      md5: a8cc5bd9689755aba6cd1896a44bf57c
-      size: 709670
+      md5: 504399d5a17d616addc2d5c706c8534d
+      size: 598397
     - path: src/preprocess.py
       hash: md5
       md5: 2b6ad0aacd9a3165d8a3b39bb9ec1198
@@ -14,23 +14,23 @@ stages:
     outs:
     - path: data/processed/test.csv
       hash: md5
-      md5: 6a3e17fbdbaf14973b3be6ed2bc04dcc
-      size: 118825
+      md5: 3d4385457c4134e76fed9ff21e239a36
+      size: 95970
     - path: data/processed/train.csv
       hash: md5
-      md5: 23627bf5ea607af5d88e84e73a1cf484
-      size: 474036
+      md5: 9fb2cdd913cd4cb65be892e81b272314
+      size: 382915
   train:
     cmd: python src/train.py
     deps:
     - path: data/processed/test.csv
       hash: md5
-      md5: 6a3e17fbdbaf14973b3be6ed2bc04dcc
-      size: 118825
+      md5: 3d4385457c4134e76fed9ff21e239a36
+      size: 95970
     - path: data/processed/train.csv
       hash: md5
-      md5: 23627bf5ea607af5d88e84e73a1cf484
-      size: 474036
+      md5: 9fb2cdd913cd4cb65be892e81b272314
+      size: 382915
     - path: src/train.py
       hash: md5
       md5: 8bade78de6a9ca13c99434d3a623eb07
@@ -38,9 +38,9 @@ stages:
     outs:
     - path: metrics.json
       hash: md5
-      md5: c54b6bf1914a5ec7876a73450193c906
+      md5: dcea6a247b736ab3008ef57d0ea1af53
       size: 79
     - path: models/model.pkl
       hash: md5
-      md5: b363b0f7837f5c1e47c17230e170a5e5
-      size: 3378
+      md5: c8c8802622cc08d99757678c1b04ffa6
+      size: 3054
