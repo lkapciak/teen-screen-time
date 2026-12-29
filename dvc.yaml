@@ -7,3 +7,14 @@ stages:
     outs:
       - data/processed/train.csv
       - data/processed/test.csv
+  train:
+    cmd: python src/train.py
+    deps:
+      - src/train.py
+      - data/processed/train.csv
+      - data/processed/test.csv
+    outs:
+      - models/model.pkl
+    metrics:
+      - metrics.json:
+          cache: false
